@@ -91,7 +91,7 @@ function QuizCard({
                     : ""
                 }`}
               >
-                <span>{option}</span>
+                <span className="leading-tight">{option}</span>
                 {isQuizChecked &&
                   playerChoiceIndex === index &&
                   question.answerIndex === index && (
