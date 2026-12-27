@@ -7,164 +7,140 @@ type Question = {
 };
 
 export const questions: Question[] = [
-  // 1. Knut
+  // Torri
   {
     id: crypto.randomUUID(),
-    prompt: "Fra hvilket land kommer kampsporten taekwondo?",
-    options: ["Japan", "Kina", "Sør-Korea", "Thailand"],
-    answerIndex: 2,
-    playerChoiceIndex: undefined,
-  },
-  // 2. Kim
-  {
-    id: crypto.randomUUID(),
-    prompt: "Hva heter broren til den italienske rørleggeren Mario?",
-    options: ["Luigi", "Vecchio", "Leonardo", "Pancetta"],
-    answerIndex: 0,
-    playerChoiceIndex: undefined,
-  },
-  // 3. Thoa
-  {
-    id: crypto.randomUUID(),
-    prompt: "Hva er arkene laget av når man lager vietnamesiske vårruller/sommerruller?",
-    options: ["Hvetemel", "Maismel", "Potetmel", "Rismel"],
-    answerIndex: 3,
-    playerChoiceIndex: undefined,
-  },
-  // 4. Lene
-  {
-    id: crypto.randomUUID(),
-    prompt: "Hvilken norsk sjokoladefabrikk holder til i Trondheim?",
-    options: ["Freia", "Nidar", "Brynild", "Cloetta"],
+    prompt: "Hva er den lengste delen av fordøyelseskanalen?",
+    options: ["Spiserøret", "Tynntarmen", "Tykktarmen", "Magesekken"],
     answerIndex: 1,
     playerChoiceIndex: undefined,
   },
-  // 5. Eva
+  // Sund
   {
     id: crypto.randomUUID(),
-    prompt: "Hvilken hunderase regnes som verdens minste?",
-    options: ["Chihuahua", "Pomeranian", "Yorkshire terrier", "Mops"],
+    prompt: "Hvilken del av øyet blir uklar ved grå stær?",
+    options: ["Linsen", "Hornhinnen", "Netthinnen", "Iris"],
     answerIndex: 0,
     playerChoiceIndex: undefined,
   },
-  // 6. Alex
+  // Olav
   {
     id: crypto.randomUUID(),
-    prompt: "Hvilken side av skipet er babord?",
-    options: ["Høyre", "Foran", "Venstre", "Bak"],
+    prompt: "Hva kalles en drone med 6 rotorer?",
+    options: ["Trikopter", "Quadkopter", "Heksakopter", "Oktokopter"],
     answerIndex: 2,
     playerChoiceIndex: undefined,
   },
-  // 7. Jean
+  // Vegard
   {
     id: crypto.randomUUID(),
-    prompt: "Hvordan sier man «katt» på fransk?",
-    options: ["Chien", "Cheval", "Oiseau", "Chat"],
+    prompt: "Hvilke farger har jordlederen?",
+    options: ["Blå og hvit", "Brun og svart", "Rød og gul", "Gul og grønn"],
     answerIndex: 3,
     playerChoiceIndex: undefined,
   },
-  // 8. Ine
+  // Morwen
   {
     id: crypto.randomUUID(),
-    prompt: "I 2012 fikk birøktere i Alsace i Frankrike en overraskelse etter at biene deres hadde funnet avfall fra M&M's-produksjon ved et biogassanlegg i nærheten. Hva skjedde?",
-    options: ["Biene døde ganske fort", "Biene laget blå og grønn honning", "Biene fikk blå og grønne striper", "Biene begynte å lage honning med sjokoladesmak"],
+    prompt: "Hvilket kjent vandretrofé får vinneren av sluttspillet i NHL?",
+    options: ["Presidents' Trophy", "Stanley Cup", "Vince Lombardi Trophy", "Ryder Cup"],
     answerIndex: 1,
     playerChoiceIndex: undefined,
   },
-  // 9. Trym
+  // Ytterbø
   {
     id: crypto.randomUUID(),
-    prompt: "Fra hvilket land kommer mesteparten av snusen som selges i Norge?",
-    options: ["Danmark", "Finland", "Sverige", "Norge"],
-    answerIndex: 2,
-    playerChoiceIndex: undefined,
-  },
-  // 10. CV
-  {
-    id: crypto.randomUUID(),
-    prompt: "Hva heter hovedstaden i Kroatia?",
-    options: ["Brüssel", "Sarajevo", "Ljubljana", "Zagreb"],
-    answerIndex: 3,
-    playerChoiceIndex: undefined,
-  },
-  // 11. AraM
-  {
-    id: crypto.randomUUID(),
-    prompt: "Hva kalles slaget i boksing der man slår oppover, gjerne mot haken?",
-    options: ["Uppercut", "Jab", "Hook", "Cross"],
+    prompt: "I hvilken by jobber Jo Nesbøs etterforsker Harry Hole?",
+    options: ["Oslo", "Bergen", "Trondheim", "Stavanger"],
     answerIndex: 0,
     playerChoiceIndex: undefined,
   },
-  // 12. Sara
+  // Jens
   {
     id: crypto.randomUUID(),
-    prompt: "Hva er den største byen i Agder?",
-    options: ["Arendal", "Kristiansand", "Grimstad", "Kristiansund"],
-    answerIndex: 1,
-    playerChoiceIndex: undefined,
-  },
-  // 13. Tone
-  {
-    id: crypto.randomUUID(),
-    prompt: "Hvis man bytter om fargene i Røde Kors-flagget, får man flagget til hvilket land?",
-    options: ["Danmark", "England", "USA", "Sveits"],
+    prompt: "Hvilke to faktorer ganges for å beregne risiko?",
+    options: ["Kostnad og tidsbruk", "Alder og erfaring", "Årsak og ansvar", "Sannsynlighet og konsekvens"],
     answerIndex: 3,
     playerChoiceIndex: undefined,
   },
-  // 14. Kjærsti
+  // Robert
   {
     id: crypto.randomUUID(),
-    prompt: "Hvilken av disse strendene ligger på Lade?",
-    options: ["Hansbakkfjæra", "Øysand", "Korsvika", "Grilstadfjæra"],
-    answerIndex: 2,
-    playerChoiceIndex: undefined,
-  },
-  // 15. Veronika
-  {
-    id: crypto.randomUUID(),
-    prompt: "Hvordan sier man «hva er klokka?» på vefsning (dialekten som blant annet snakkes i Mosjøen)?",
-    options: ["«Ka e klekko?»", "«Ke e klåkko?»", "«Kva er klukkjo?»", "«Ka e klokka, kiz?»"],
+    prompt: "Hva står VVS for?",
+    options: ["Vann, vass og sanitær", "Varme, ventilasjon og sanitær", "Vann, vedlikehold og service", "Vann, varme og strøm"],
     answerIndex: 1,
     playerChoiceIndex: undefined,
   },
-  // 16. Christina
+  // Sindre
   {
     id: crypto.randomUUID(),
-    prompt: "Den antikke poeten Sapfo skrev kjærlighetsdikt til kvinner. Hun bodde på øya Lesbos. Hvilket land tilhører øya?",
-    options: ["Hellas", "Italia", "Tyrkia", "Kroatia"],
+    prompt: "Hvor gikk det store kvikkleireskredet i 1978?",
+    options: ["Rissa", "Verdal", "Gjerdrum", "Alta"],
     answerIndex: 0,
     playerChoiceIndex: undefined,
   },
-  // 17. Ann Kristin
+  // Fred
   {
     id: crypto.randomUUID(),
-    prompt: "Hvordan lagde man som regel pizzasaus til hjemmelaget pizza på 80-tallet?",
-    options: ["Brukte bare ketsjup", "Kjøpte Peppes-saus fra butikken", "Blandet tomatpuré med vann", "Moste San Marzano- eller pomodorotomater med hendene"],
-    answerIndex: 2,
-    playerChoiceIndex: undefined,
-  },
-  // 18. Tina
-  {
-    id: crypto.randomUUID(),
-    prompt: "Hvor kommer du hvis du ringer 112?",
-    options: ["Brann- og redningsvesenets nødmeldesentral", "Akuttmedisinsk kommunikasjonssentral", "Politiets sentralbord", "Politiets operasjonssentral"],
+    prompt: "Hvilken HTTP-kode får du når serveren ikke finner siden?",
+    options: ["200", "423", "305", "404"],
     answerIndex: 3,
     playerChoiceIndex: undefined,
   },
-  // 19. Adrian
+  // Mamma
   {
     id: crypto.randomUUID(),
-    prompt: "Hva er verdens største hav?",
-    options: ["Atlanterhavet", "Stillehavet", "Indiahavet", "Nordishavet"],
+    prompt: "Hvilken sauerase er mest kjent for å gi myk ull?",
+    options: ["Spælsau", "Merinosau", "Gammelnorsk sau", "Suffolksau"],
     answerIndex: 1,
     playerChoiceIndex: undefined,
   },
-  // 20. Berit
+  // T sølv
   {
     id: crypto.randomUUID(),
-    prompt: "Stabburet har nylig endret oppskriften på Stabbur-Makrell (makrell i tomat). Hva har de gjort?",
-    options: ["Mindre fisk og mer sukker", "Mer fisk og mindre sukker", "Byttet makrell med sild", "Fjernet tomatsausen og lansert makrell i olje"],
+    prompt: "Hva het Oslo rett før byen skiftet navn i 1925?",
+    options: ["Bjørgvin", "Nidaros", "Kristiania", "Viken"],
+    answerIndex: 2,
+    playerChoiceIndex: undefined,
+  },
+  // T åse
+  {
+    id: crypto.randomUUID(),
+    prompt: "Hva står AAP for?",
+    options: ["Arbeidsavklaringspenger", "Alminnelig arbeidspensjon", "Arbeidsavhengig pensjon", "Avtalt arbeidspermisjon"],
     answerIndex: 0,
+    playerChoiceIndex: undefined,
+  },
+  // T britt
+  {
+    id: crypto.randomUUID(),
+    prompt: "Hvem spiller Maximus i «Gladiator» (2000)?",
+    options: ["Brad Pitt", "Mel Gibson", "Joaquin Phoenix", "Russell Crowe"],
+    answerIndex: 3,
+    playerChoiceIndex: undefined,
+  },
+  // Marcus
+  {
+    id: crypto.randomUUID(),
+    prompt: "Hva het Manchester Citys hjemmebane før Etihad?",
+    options: ["Old Trafford", "Maine Road", "Goodison Park", "Highbury"],
+    answerIndex: 1,
+    playerChoiceIndex: undefined,
+  },
+  // Magnus
+  {
+    id: crypto.randomUUID(),
+    prompt: "Hvilken av disse er vanligvis sterkest?",
+    options: ["Eau de parfum", "Eau de cologne", "Eau de toilette", "Body mist"],
+    answerIndex: 0,
+    playerChoiceIndex: undefined,
+  },
+  // Henrik
+  {
+    id: crypto.randomUUID(),
+    prompt: "Hvilket land kommer Samsung fra?",
+    options: ["Japan", "Kina", "Sør-Korea", "Taiwan"],
+    answerIndex: 2,
     playerChoiceIndex: undefined,
   },
 ];
