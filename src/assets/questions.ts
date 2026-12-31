@@ -7,139 +7,143 @@ type Question = {
 };
 
 export const questions: Question[] = [
-  // Torri
   {
     id: crypto.randomUUID(),
-    prompt: "Hva er den lengste delen av fordøyelseskanalen?",
-    options: ["Spiserøret", "Tynntarmen", "Tykktarmen", "Magesekken"],
+    prompt: "Hva er hovedstaden på Cuba?",
+    options: ["Santiago de Cuba", "Havana", "Santo Domingo", "San Juan"],
     answerIndex: 1,
     playerChoiceIndex: undefined,
   },
-  // Sund
   {
     id: crypto.randomUUID(),
-    prompt: "Hvilken del av øyet blir uklar ved grå stær?",
-    options: ["Linsen", "Hornhinnen", "Netthinnen", "Iris"],
+    prompt: "Hvordan uttales «Munch» ifølge Edvard Munchs familie?",
+    options: ["«Monk» med o-lyd", "«Mønsj» som munch på engelsk", "«Månk» med å-lyd", "«Munk» med u-lyd"],
+    answerIndex: 3,
+    playerChoiceIndex: undefined,
+  },
+  {
+    id: crypto.randomUUID(),
+    prompt: "Hva heter børs- og finansgaten i New York?",
+    options: ["Wall Street", "Fifth Avenue", "Broadway", "Madison Avenue"],
     answerIndex: 0,
     playerChoiceIndex: undefined,
   },
-  // Olav
   {
     id: crypto.randomUUID(),
-    prompt: "Hva kalles en drone med 6 rotorer?",
-    options: ["Trikopter", "Quadkopter", "Heksakopter", "Oktokopter"],
+    prompt: "Hva het Tors hammer?",
+    options: ["Trollhammaren", "Gungne", "Mjølner", "Draupne"],
     answerIndex: 2,
     playerChoiceIndex: undefined,
   },
-  // Vegard
   {
     id: crypto.randomUUID(),
-    prompt: "Hvilke farger har jordlederen?",
-    options: ["Blå og hvit", "Brun og svart", "Rød og gul", "Gul og grønn"],
-    answerIndex: 3,
-    playerChoiceIndex: undefined,
-  },
-  // Morwen
-  {
-    id: crypto.randomUUID(),
-    prompt: "Hvilket kjent vandretrofé får vinneren av sluttspillet i NHL?",
-    options: ["Presidents' Trophy", "Stanley Cup", "Vince Lombardi Trophy", "Ryder Cup"],
-    answerIndex: 1,
-    playerChoiceIndex: undefined,
-  },
-  // Ytterbø
-  {
-    id: crypto.randomUUID(),
-    prompt: "I hvilken by jobber Jo Nesbøs etterforsker Harry Hole?",
-    options: ["Oslo", "Bergen", "Trondheim", "Stavanger"],
+    prompt: "Hva er en autodidakt?",
+    options: ["En som er selvlært", "En selvkjørende bil", "En som er født med perfekt gehør", "En automatisk oversetter"],
     answerIndex: 0,
     playerChoiceIndex: undefined,
   },
-  // Jens
   {
     id: crypto.randomUUID(),
-    prompt: "Hvilke to faktorer ganges for å beregne risiko?",
-    options: ["Kostnad og tidsbruk", "Alder og erfaring", "Årsak og ansvar", "Sannsynlighet og konsekvens"],
-    answerIndex: 3,
-    playerChoiceIndex: undefined,
-  },
-  // Robert
-  {
-    id: crypto.randomUUID(),
-    prompt: "Hva står VVS for?",
-    options: ["Vann, vass og sanitær", "Varme, ventilasjon og sanitær", "Vann, vedlikehold og service", "Vann, varme og strøm"],
+    prompt: "Hvem i gresk mytologi ble forelsket i sitt eget speilbilde?",
+    options: ["Adonis", "Narcissus", "Icarus", "Apollo"],
     answerIndex: 1,
     playerChoiceIndex: undefined,
   },
-  // Sindre
   {
     id: crypto.randomUUID(),
-    prompt: "Hvor gikk det store kvikkleireskredet i 1978?",
-    options: ["Rissa", "Verdal", "Gjerdrum", "Alta"],
-    answerIndex: 0,
-    playerChoiceIndex: undefined,
-  },
-  // Fred
-  {
-    id: crypto.randomUUID(),
-    prompt: "Hvilken HTTP-kode får du når serveren ikke finner siden?",
-    options: ["200", "423", "305", "404"],
+    prompt: "Hva er det maksimale antallet tippoldeforeldre et menneske kan ha?",
+    options: ["2", "4", "8", "16"],
     answerIndex: 3,
     playerChoiceIndex: undefined,
   },
-  // Mamma
   {
     id: crypto.randomUUID(),
-    prompt: "Hvilken sauerase er mest kjent for å gi myk ull?",
-    options: ["Spælsau", "Merinosau", "Gammelnorsk sau", "Suffolksau"],
-    answerIndex: 1,
-    playerChoiceIndex: undefined,
-  },
-  // T sølv
-  {
-    id: crypto.randomUUID(),
-    prompt: "Hva het Oslo rett før byen skiftet navn i 1925?",
-    options: ["Bjørgvin", "Nidaros", "Kristiania", "Viken"],
+    prompt: "Ingenting som å bli slått i arma etter å ha tatt BCG. Hva beskytter BCG-vaksinen mot?",
+    options: ["Meslinger", "Stivkrampe", "Tuberkulose", "Polio"],
     answerIndex: 2,
     playerChoiceIndex: undefined,
   },
-  // T åse
   {
     id: crypto.randomUUID(),
-    prompt: "Hva står AAP for?",
-    options: ["Arbeidsavklaringspenger", "Alminnelig arbeidspensjon", "Arbeidsavhengig pensjon", "Avtalt arbeidspermisjon"],
-    answerIndex: 0,
-    playerChoiceIndex: undefined,
-  },
-  // T britt
-  {
-    id: crypto.randomUUID(),
-    prompt: "Hvem spiller Maximus i «Gladiator» (2000)?",
-    options: ["Brad Pitt", "Mel Gibson", "Joaquin Phoenix", "Russell Crowe"],
-    answerIndex: 3,
-    playerChoiceIndex: undefined,
-  },
-  // Marcus
-  {
-    id: crypto.randomUUID(),
-    prompt: "Hva het Manchester Citys hjemmebane før Etihad?",
-    options: ["Old Trafford", "Maine Road", "Goodison Park", "Highbury"],
+    prompt: "Hvor i landet kommer DDE fra?",
+    options: ["Tiller", "Namsos", "Steinkjer", "Levanger"],
     answerIndex: 1,
     playerChoiceIndex: undefined,
   },
-  // Magnus
   {
     id: crypto.randomUUID(),
-    prompt: "Hvilken av disse er vanligvis sterkest?",
-    options: ["Eau de parfum", "Eau de cologne", "Eau de toilette", "Body mist"],
+    prompt: "Hvilket vesen sier «Mrrglglglgl»?",
+    options: ["Murloc", "Kobold", "Gnoll", "Troll"],
     answerIndex: 0,
     playerChoiceIndex: undefined,
   },
-  // Henrik
   {
     id: crypto.randomUUID(),
-    prompt: "Hvilket land kommer Samsung fra?",
-    options: ["Japan", "Kina", "Sør-Korea", "Taiwan"],
+    prompt: "Hvilken artist går under tilnavnet «The Boss»?",
+    options: ["Elvis Presley", "Petter Wavold", "Bruce Springsteen", "Jon Bon Jovi"],
+    answerIndex: 2,
+    playerChoiceIndex: undefined,
+  },
+  {
+    id: crypto.randomUUID(),
+    prompt: "Hvilket organ rammes av myopi?",
+    options: ["Øret", "Hjertet", "Lungene", "Øyet"],
+    answerIndex: 3,
+    playerChoiceIndex: undefined,
+  },
+  {
+    id: crypto.randomUUID(),
+    prompt: "Hva slags vesen er en guppy?",
+    options: ["En akvariefisk", "En groupie med dysleksi", "En gnager", "En papegøye"],
+    answerIndex: 0,
+    playerChoiceIndex: undefined,
+  },
+  {
+    id: crypto.randomUUID(),
+    prompt: "Hva kalles de to korteste sidene i en rettvinklet trekant?",
+    options: ["Hypotenusene", "Katetene", "Cosinusene", "Perpendikulærene"],
+    answerIndex: 1,
+    playerChoiceIndex: undefined,
+  },
+  {
+    id: crypto.randomUUID(),
+    prompt: "Hva er klengenavnet til bokseren Ole Klemetsen?",
+    options: ["Majonesen", "Knusern", "Lukkøye", "Hammeren"],
+    answerIndex: 2,
+    playerChoiceIndex: undefined,
+  },
+  {
+    id: crypto.randomUUID(),
+    prompt: "Paven snakker ofte om «Spiritus Sanctus». Hva betyr det på latin?",
+    options: ["Den hellige sprit", "Den hellige stol", "Det hellige vann", "Den hellige ånd"],
+    answerIndex: 3,
+    playerChoiceIndex: undefined,
+  },
+  {
+    id: crypto.randomUUID(),
+    prompt: "Hva er verdens mestselgende brus?",
+    options: ["Fanta", "Coca-Cola", "Pepsi", "Julebrus"],
+    answerIndex: 1,
+    playerChoiceIndex: undefined,
+  },
+  {
+    id: crypto.randomUUID(),
+    prompt: "I 2026 ble det annonsert hvem som blir den nye James Bond. Hvem?",
+    options: ["Robert Pattinson", "Nils Ole Oftebro", "Callum Turner", "Aaron Taylor-Johnson"],
+    answerIndex: 0,
+    playerChoiceIndex: undefined,
+  },
+  {
+    id: crypto.randomUUID(),
+    prompt: "Hvem grunnla Nidaros (Trondheim) i 997?",
+    options: ["Olav den hellige", "Tore Hund", "Harald Hårfagre", "Olav Tryggvason"],
+    answerIndex: 3,
+    playerChoiceIndex: undefined,
+  },
+  {
+    id: crypto.randomUUID(),
+    prompt: "Hva kalles brettet kunstnere bruker for å blande maling?",
+    options: ["Staffeli", "Lerret", "Palett", "Spatel"],
     answerIndex: 2,
     playerChoiceIndex: undefined,
   },
